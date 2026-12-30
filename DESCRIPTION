@@ -1,6 +1,6 @@
 Package: eleccionesMX
 Title: Resultados Electorales de México por Municipio
-Version: 0.1.0
+Version: 0.1.1
 Authors@R:
     person("Miguel Ángel", "Martínez Ríos", , "p42538@correo.uia.mx", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0002-6101-4663"))
@@ -10,7 +10,7 @@ Description: Trae los resultados de 49 elecciones mexicanas por municipio, de
     número efectivo de partidos, compara dos elecciones y dibuja mapas. Los
     datos vienen de los resultados que publica el Instituto Nacional
     Electoral. Es un paquete independiente: no es una herramienta oficial.
-License: MIT + file LICENSE
+License: AGPL-3
 Language: es
 URL: https://github.com/MiguelMarRios/eleccionesMX
 BugReports: https://github.com/MiguelMarRios/eleccionesMX/issues
