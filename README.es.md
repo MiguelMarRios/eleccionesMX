@@ -1,0 +1,55 @@
+# eleccionesMX
+
+[English](https://miguelmarrios.github.io/eleccionesMX/README.md) \|
+Español
+
+Resultados electorales de México por municipio, listos para usar: 49
+elecciones de 1991 a 2024.
+
+![Participación por municipio en 2024](reference/figures/ejemplo.png)
+
+## Instalación
+
+``` r
+
+pak::pak("MiguelMarRios/eleccionesMX")
+```
+
+## Cómo funciona
+
+``` r
+
+library(eleccionesMX)
+
+elecciones_disponibles()
+d <- obtener_votos("presidencia", 2024, estado = "Edomex")
+calcular_competencia(d)
+comparar_votos("presidencia", 2018, 2024, "participacion", estado = "Edomex")
+historia_votos("presidencia", estado = "Edomex", municipio = "Toluca")
+mapa_votos(d, "participacion")
+```
+
+## Qué tener en cuenta
+
+- Los votos de coaliciones con un solo emblema están en `coalicion` y no
+  se pueden repartir entre los partidos. Pesa sobre todo en 2000, 2003 y
+  2006 y en algunas locales; el paquete te avisa.
+- Las elecciones locales de 2024 no están.
+- No trae datos de personas y trata igual a todos los partidos.
+- Es independiente: no es una herramienta oficial del INE. Cita al INE
+  como fuente.
+
+## Crédito
+
+Hecho por Miguel Ángel Martínez Ríos ([ORCID
+0000-0002-6101-4663](https://orcid.org/0000-0002-6101-4663)). Puedes
+usarlo, adaptarlo y compartirlo, también en trabajo pagado, con la
+licencia MIT, que obliga a conservar el aviso de autoría en cualquier
+copia. Si lo usas en un artículo, informe, mapa, clase o nota, da el
+crédito al autor:
+
+> Martínez Ríos, M. Á. (2026). *eleccionesMX: Resultados electorales de
+> México por municipio, 1991 a 2024* (versión 0.1.0).
+> <https://github.com/MiguelMarRios/eleccionesMX>
+
+Cita también a la institución que produjo los datos.
