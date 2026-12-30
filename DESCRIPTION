@@ -1,0 +1,26 @@
+Package: eleccionesMX
+Title: Resultados Electorales de México por Municipio
+Version: 0.1.0
+Authors@R:
+    person("Miguel Ángel", "Martínez Ríos", , "p42538@correo.uia.mx", role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0000-0002-6101-4663"))
+Description: Trae los resultados de 49 elecciones mexicanas por municipio, de
+    1991 a 2024: presidencia, senadurías, diputaciones federales y locales,
+    gubernaturas y ayuntamientos. Calcula porcentajes, participación, margen y
+    número efectivo de partidos, compara dos elecciones y dibuja mapas. Los
+    datos vienen de los resultados que publica el Instituto Nacional
+    Electoral. Es un paquete independiente: no es una herramienta oficial.
+License: MIT + file LICENSE
+Language: es
+URL: https://github.com/MiguelMarRios/eleccionesMX
+BugReports: https://github.com/MiguelMarRios/eleccionesMX/issues
+Depends: R (>= 4.1.0)
+Imports: cli (>= 3.4.0), territorioMX (>= 0.2.4), utils
+Suggests: contextoMX, ggplot2 (>= 3.4.0), sf, testthat (>= 3.0.0)
+Remotes: MiguelMarRios/territorioMX, MiguelMarRios/contextoMX
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1

@@ -1,0 +1,7 @@
+url: https://miguelmarrios.github.io/eleccionesMX/
+lang: es
+template:
+  bootstrap: 5
+  bslib:
+    primary: "#1D2550"
+    navbar-bg: "#1D2550"
